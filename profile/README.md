@@ -57,12 +57,12 @@ Whether you are writing your first SQL query, teaching database fundamentals, or
 
 | Feature | What you can do |
 | :--- | :--- |
-| [**Online SQL Editor**](https://www.queryclass.app/editor) | Write, execute, and experiment with SQL queries directly in your browser. |
+| [**Online SQL Editor**](https://www.queryclass.app/) | Write, execute, and experiment with SQL queries directly in your browser. |
 | [**Learn SQL**](https://www.queryclass.app/learn-sql) | Develop SQL and database skills through structured, interactive lessons. |
 | [**SQL Challenges**](https://www.queryclass.app/challenges) | Apply your knowledge through practical SQL problem-solving exercises. |
 | [**ER Diagram Designer**](https://www.queryclass.app/er-diagrams) | Visually design relational database schemas and explore relationships. |
 | [**Database Guide**](https://www.queryclass.app/database-guide) | Explore database fundamentals, SQL concepts, and practical tutorials. |
-| [**Sample Databases**](https://www.queryclass.app/editor) | Practice SQL using built-in relational database scenarios with realistic fictional data. |
+| [**Sample Databases**](https://www.queryclass.app/) | Practice SQL using built-in relational database scenarios with realistic fictional data. |
 
 ### Try a SQL query
 
@@ -74,7 +74,7 @@ FROM students
 LIMIT 5;
 ```
 
-[**Open the Online SQL Editor and try it yourself**](https://www.queryclass.app/editor)
+[**Open the Online SQL Editor and try it yourself**](https://www.queryclass.app/)
 
 <details>
 <summary><strong>What makes QueryClass different?</strong></summary>
