@@ -1,6 +1,8 @@
 <div align="center">
 
-<img src="../assets/kongra-logo.png" alt="KONGRA official logo" width="112" />
+<a href="https://kongra.dev/">
+  <img src="https://raw.githubusercontent.com/kongra-dev/.github/main/assets/kongra-logo.svg" alt="KONGRA official logo" width="260" />
+</a>
 
 # KONGRA
 
@@ -26,7 +28,7 @@ We focus on solving meaningful problems, reducing unnecessary complexity, and ma
 ## Our Products
 
 <a href="https://www.queryclass.app/">
-  <img src="../assets/queryclass-logo.svg" alt="QueryClass SQL learning and practice platform" width="240" />
+  <img src="https://raw.githubusercontent.com/kongra-dev/.github/main/assets/queryclass-logo.svg" alt="QueryClass - Online SQL editor, SQL practice and learning platform" width="240" />
 </a>
 
 ### Learn SQL. Practice SQL. Build databases.
